@@ -56,7 +56,7 @@ The improved model achieved a substantial reduction in prediction error by incor
 - **Dashboard:** Streamlit
 - **Development:** Jupyter Notebook, VS Code
 
-## The project was developed through the following stages:
+## 📋 The project was developed through the following stages:
  1) Dataset loading
  2) Exploratory Data Analysis
  3) Data cleaning
