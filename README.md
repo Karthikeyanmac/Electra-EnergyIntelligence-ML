@@ -1,4 +1,4 @@
-# ⚡ Electricity Demand Forecasting & Energy Intelligence Dashboard
+# ⚡ Energy Management and Forecasting System
 
 An end-to-end Machine Learning project for analyzing historical electricity consumption and forecasting future demand using a Random Forest Regressor.
 
