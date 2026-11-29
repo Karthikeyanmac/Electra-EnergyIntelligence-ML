@@ -4,6 +4,8 @@ An end-to-end Machine Learning project for analyzing historical electricity cons
 
 The project also features an interactive, dark-themed dashboard built with Streamlit and Plotly to visualize historical trends, model performance, and predicted electricity demand.
 
+
+
 ## 🚀 Project Overview
 
 Electricity demand forecasting helps understand consumption patterns and estimate future energy requirements.
